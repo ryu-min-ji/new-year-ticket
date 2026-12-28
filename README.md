@@ -2,9 +2,9 @@
 
 「내가 바꾸고 싶은 행정 불편 한 줄」 캠페인을 위한 새해맞이 온라인 롤링페이퍼
 
-**[페이지 바로 열기](https://claude.ai/artifact/Jze3waChrdvACnxRC8axk4)** (로그인 없이 볼 수 있습니다)
+**[페이지 바로 열기](https://ryu-min-ji.github.io/new-year-ticket/)** (로그인 없이 볼 수 있습니다)
 
-[![번호표 기계 위에 양 캐릭터가 있고, 아래로 번호표가 길게 이어진 첫 화면](docs/preview.png)](https://claude.ai/artifact/Jze3waChrdvACnxRC8axk4)
+[![번호표 기계 위에 양 캐릭터가 있고, 아래로 번호표가 길게 이어진 첫 화면](docs/preview.png)](https://ryu-min-ji.github.io/new-year-ticket/)
 
 ## 아이디어
 
